@@ -45,7 +45,7 @@ export function SiteHeader() {
           {loading ? null : session ? (
             <>
               <Button asChild variant="ghost" size="sm">
-                <Link to="/orders">طلباتي</Link>
+                {phone ? <Link to="/orders">طلباتي</Link> : <Link to="/admin">لوحة التحكم</Link>}
               </Button>
               <Button variant="ghost" size="sm" onClick={() => void signOut()} aria-label="تسجيل الخروج">
                 <LogOut className="size-4" />
